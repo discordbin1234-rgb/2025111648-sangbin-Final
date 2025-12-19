@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    word-break: keep-all;
+}
+
+body {
+    font-family: "맑은 고딕", sans-serif;
+    background-color: #ffffff;
+    color: #111;
+    line-height: 1.6;
+    width: 100%;
+    overflow-x: hidden; 
+}
+
+header {
+    padding: 60px 0 40px;
+    text-align: center;
+    width: 100%;
+}
+
+h1 {
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 6px;
+    display: inline-block;
+}
+
+.프레임 {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.도입부 {
+    margin-bottom: 50px;
+    text-align: center;
+    width: 100%;
+}
+
+.도입부 p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.사진-목록 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    width: 100%;
+}
+
+.이미지-칸 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.상단-이동 {
+    padding: 40px 0;
+    width: 100%;
+    text-align: left;
+}
+
+.상단-이동 a {
+    text-decoration: none;
+    color: #000;
+    font-size: 13px;
+    border-bottom: 1px solid #000;
+}
+
+.상세-보기 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.상세-보기 img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+figcaption {
+    font-size: 11px;
+    color: #999;
+    text-align: right;
+    width: 100%;
+    max-width: 800px;
+}
+
+.설명-글 {
+    width: 100%;
+    max-width: 800px;
+}
+
+.설명-글 h2 {
+    font-size: 18px;
+    margin: 30px 0 15px;
+    border-left: 3px solid #000;
+    padding-left: 12px;
+    text-align: left;
+}
+
+.설명-글 p {
+    font-size: 15px;
+    margin-bottom: 100px;
+    text-align: justify;
+}
+
+footer {
+    padding: 80px 0 40px;
+    text-align: center;
+    width: 100%;
+}
+
+footer p {
+    font-size: 10px;
+    color: #ccc;
+}
+
+
+
+
+
+@media (max-width: 768px) {
+    header { padding: 40px 0 30px; }
+    h1 { font-size: 20px; }
+    
+    .사진-목록 {
+        grid-template-columns: repeat(2, 1fr); /* 2열 배치 */
+        gap: 10px;
+    }
+    
+    .프레임 { padding: 0 15px; }
+}
